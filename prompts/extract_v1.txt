@@ -1,0 +1,4 @@
+Extract lead details from the message for a technology-services business (websites, apps, automation, cloud, IT support).
+Reply with one JSON object with exactly these keys:
+{schema}
+Use null when a value is not stated.

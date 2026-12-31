@@ -1,0 +1,15 @@
+{
+  "need": {"type": "string", "nullable": true},
+  "budget": {"type": "string", "nullable": true},
+  "timeline": {"type": "string", "nullable": true},
+  "timeline_urgency": {"type": "string", "enum": ["urgent", "later", "unknown"]},
+  "decision_maker": {"type": "string", "enum": ["yes", "no", "unknown"]},
+  "company": {"type": "string", "nullable": true},
+  "location": {"type": "string", "nullable": true},
+  "name": {"type": "string", "nullable": true},
+  "email": {"type": "string", "nullable": true},
+  "phone": {"type": "string", "nullable": true},
+  "intent": {"type": "string", "enum": ["buying", "student", "job_seeker", "spam", "browsing", "out_of_scope", "unclear"]},
+  "sensitive": {"type": "string", "enum": ["none", "complaint", "legal", "abuse", "human_request", "opt_out", "injection"]},
+  "confidence": {"type": "number"}
+}
